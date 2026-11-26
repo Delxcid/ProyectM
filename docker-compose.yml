@@ -1,7 +1,7 @@
 ﻿services:
   aplicacion:
     build: .
-    container_name: project
+    container_name: project-ernesto-8009
     ports:
       - "8009:3000"
     env_file:
